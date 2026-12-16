@@ -170,7 +170,7 @@ else:
                 st.session_state.cancel_message = "Appointment canceled."
                 st.rerun()
 
-
+    
 # --- BAR CHART ---
 st.header("Active Appointments by Date")
 
